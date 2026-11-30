@@ -17,7 +17,58 @@ require_once("globals.php");
 </head>
 
 <body>
-  
+    <header>
+        <nav id="main-navbar" class="navbar navbar-expand-lg">
+            <a href="<?= $BASE_URL ?>" class="navbar-brand"><span id="filmes-title"></span></a>
+            <button class="navbar-toggler" type="button"><i class="fas fa-bars"></i></button>
+            <form method="GET" id="serch-form">
+                <input type="text" class="form-control" placeholder="Buscar Filmes">
+                <button type="submit"><i class="fas fa-search"></i></button>
+            </form>
+            <div class="collapse navbar-collapse "id="navbar">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a href="<?$BASE_URL ?>auth.php" class="nav-link">
+                            Entrar / Cadastrar
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <footer id="footer">
+        <ul>
+            <li>
+                <a href="#">
+                    <i class="fab fa-facebook-square"></i>
+                </a>
+            </li>
+            <li>
+                <a href="#">
+                    <i class="fab fa-instagram"></i>
+                </a>
+            </li>
+            <li>
+                <a href="#">
+                    <i class="fab fa-youtube"></i>
+                </a>
+            </li>
+        </ul>
+        <div id="footer-link-container">
+            <ul>
+                <li>
+                    <a href="#">Adicionar filme</a>
+                </li>
+                <li>
+                    <a href="#">Adicionar crítica</a>
+                </li>
+                <li>
+                    <a href="#">Entrar / Registrar</a>
+                </li>
+            </ul>
+        </div>
+        <p>&copy; 2026 Alexandre Henrique Mandri</p>
+    </footer>
 </body>
 
 </html>
