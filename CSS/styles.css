@@ -1,3 +1,102 @@
-body{
-    /* background: greenyellow; */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: #000;
+}
+
+/* NAVBAR */
+.navbar-brand {
+    display: flex;
+    align-items: center;
+  position: relative;
+}
+
+#logo {
+  width: 50px;
+}
+#filmes-title {
+    color: white;
+    margin-left: 10px;
+    font-size: 30px;
+    font-weight: bold;
+    position: static;
+  /* color: white;
+    position: absolute;
+    bottom: -2px;
+    left: 55px;
+    font-size: 30px;
+    font-weight: bold; */
+}
+
+#main-navbar {
+    display: flex;
+    align-items: center;
+  background: #121212;
+  padding: 15px;
+}
+
+/* SEARCH */
+#search-form {
+  display: flex;
+  align-items: center;
+  width: 50%;
+  margin: 0 auto;
+  background: white;
+  border-radius: 5px;
+}
+
+#search-form .form-control {
+  border: none;
+  box-shadow: none;
+}
+
+/* MENU */
+#navbar {
+  min-width: 30%;
+}
+
+.navbar-nav {
+  width: 100%;
+  justify-content: flex-end;
+}
+
+.navbar-nav .nav-link {
+  color: white;
+  transition: 0.3s;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #999;
+}
+
+/* CONTEUDO */
+#main-container {
+  min-height: 70vh;
+  color: white;
+  padding: 40px;
+}
+/* FOOTER */
+#footer {
+  background: #121212;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+#footer ul {
+  list-style: none;
+}
+#footer ul li {
+  display: inline-block;
+  margin: 0 15px;
+}
+
+#footer a {
+  color: white;
+}
+
+#footer-link-container {
+  margin: 20px 0;
 }
