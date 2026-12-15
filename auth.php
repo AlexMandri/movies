@@ -1,5 +1,6 @@
 <?php
-require_once("./templates/header.php");
+require_once __DIR__ . "/globals.php";
+require_once __Dir__ ."/templates/header.php";
 ?>
 
 <!-- Formulário de login e cadastro -->
