@@ -1,6 +1,6 @@
 <?php
 require_once __DIR__ . "/globals.php";
-require_once __Dir__ ."/templates/header.php";
+require_once __Dir__ . "/templates/header.php";
 ?>
 
 <!-- Formulário de login e cadastro -->
@@ -40,52 +40,31 @@ require_once __Dir__ ."/templates/header.php";
                     </div>
 
                     <div class="form-group">
-
                         <label for="name">Nome:</label>
-
                         <input type="text" class="form-control" id="name" name="name" placeholder="Digite seu nome">
-
                     </div>
 
                     <div class="form-group">
-
                         <label for="lastname">Sobrenome:</label>
-
                         <input type="text" class="form-control" id="lastname" name="lastname" placeholder="Digite seu sobrenome">
-
                     </div>
 
                     <div class="form-group">
-
                         <label for="password">Senha:</label>
-
                         <input type="password" class="form-control" id="password" name="password" placeholder="Digite sua senha">
-
                     </div>
 
                     <div class="form-group">
-
                         <label for="confirmpassword">Confirmação de senha:</label>
-
                         <input type="password" class="form-control" id="confirmpassword" name="confirmpassword" placeholder="Confirme sua senha">
-
                     </div>
 
                     <input type="submit" class="btn card-btn" value="Registrar">
-
                 </form>
-
             </div>
-
         </div>
-
     </div>
-
 </div>
-
-</div>
-
-
 
 <?php
 require_once("./templates/footer.php");
