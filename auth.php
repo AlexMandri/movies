@@ -8,6 +8,9 @@ require_once __Dir__ . "/templates/header.php";
 <div id="main-container" class="container-fluid">
     <div class="col-md-12">
         <div class="row" id="auth-row">
+
+            <!--Inicio Login -->
+
             <div class="col-md-4" id="login-container">
 
                 <h2>Entrar</h2>
@@ -28,6 +31,9 @@ require_once __Dir__ . "/templates/header.php";
                 </form>
 
             </div>
+
+            <!-- fim login -->
+            <!--Inicio Cadastro -->
 
             <div class="col-md-4" id="register-container">
 
@@ -62,6 +68,9 @@ require_once __Dir__ . "/templates/header.php";
                     <input type="submit" class="btn card-btn" value="Registrar">
                 </form>
             </div>
+
+            <!-- Fim cadasto -->
+
         </div>
     </div>
 </div>

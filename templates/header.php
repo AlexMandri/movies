@@ -23,6 +23,7 @@ if (!empty($flassMessage["msg"])) {
     <link rel="stylesheet"
         href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
     <link rel="stylesheet" href="<?= $BASE_URL ?>CSS/styles.css">
+    <link rel="stylesheet" href="<?= $BASE_URL ?>CSS/style-auth.css">
 </head>
 
 <body>
