@@ -6,12 +6,12 @@ require_once __Dir__ . "/templates/header.php";
 <!-- Formulário de login e cadastro -->
 
 <div id="main-container" class="container-fluid">
-    <div class="col-md-12">
-        <div class="row" id="auth-row">
+    <div class="auth-wrapper">
+        <div class="auth-card" id="authCard">
 
             <!--Inicio Login -->
 
-            <div class="col-md-4" id="login-container">
+            <div class="auth-panel login-panel" id="login-container">
 
                 <h2>Entrar</h2>
                 <form action="<?= $BASE_URL ?>auth_process.php" method="POST">
@@ -19,30 +19,35 @@ require_once __Dir__ . "/templates/header.php";
 
                     <div class="form-group">
                         <label for="email">E-mail:</label>
-                        <input type="email" class="form-control" id="email" name="email" placeholder="Digite seu e-mail">
+                        <input type="email" class="form-control" id="login-email" name="email" placeholder="Digite seu e-mail">
                     </div>
 
                     <div class="form-group">
                         <label for="password">Senha:</label>
-                        <input type="password" class="form-control" id="password" name="password" placeholder="Digite sua senha">
+                        <input type="password" class="form-control" id="login-password" name="password" placeholder="Digite sua senha">
                     </div>
 
                     <input type="submit" class="btn card-btn" value="Entrar">
                 </form>
+
+                <div class="auth-switch">
+                    <p>Ainda não tem uma conta?</p>
+                    <button type="button" onclick="flipCard()">Criar conta</button>
+                </div>
 
             </div>
 
             <!-- fim login -->
             <!--Inicio Cadastro -->
 
-            <div class="col-md-4" id="register-container">
+            <div class="auth-panel register-panel" id="register-container">
 
                 <h2>Criar Conta</h2>
                 <form action="<?= $BASE_URL ?>auth_process.php" method="POST">
                     <input type="hidden" name="type" value="register">
                     <div class="form-group">
                         <label for="email">E-mail:</label>
-                        <input type="email" class="form-control" id="email" name="email" placeholder="Digite seu e-mail">
+                        <input type="email" class="form-control" id="register-email" name="email" placeholder="Digite seu e-mail">
                     </div>
 
                     <div class="form-group">
@@ -57,7 +62,7 @@ require_once __Dir__ . "/templates/header.php";
 
                     <div class="form-group">
                         <label for="password">Senha:</label>
-                        <input type="password" class="form-control" id="password" name="password" placeholder="Digite sua senha">
+                        <input type="password" class="form-control" id="register-password" name="password" placeholder="Digite sua senha">
                     </div>
 
                     <div class="form-group">
@@ -67,13 +72,21 @@ require_once __Dir__ . "/templates/header.php";
 
                     <input type="submit" class="btn card-btn" value="Registrar">
                 </form>
+
+                <div class="auth-switch">
+                    <p>Já possui uma conta?</p>
+                    <button type="button" onclick="flipCard()">Entrar</button>
+                </div>
+
             </div>
 
             <!-- Fim cadasto -->
 
-        </div>
-    </div>
-</div>
+        </div> <!-- auth-card -->
+    </div> <!-- auth-wrapper -->
+</div> <!-- main-container -->
+
+<script src="<?= $BASE_URL ?>JS/auth.js"></script>
 
 <?php
 require_once("./templates/footer.php");
