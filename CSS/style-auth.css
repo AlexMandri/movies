@@ -1,6 +1,81 @@
-#auth-row {
+/* #auth-row {
   justify-content: space-evenly;
+} */
+/* ----------- Flip --------- */
+
+/* Área externa do formulário */
+.auth-wrapper {
+  width: 100%;
+  max-width: 450px;
+  margin: 0 auto;
+  perspective: 1600px;
+  
 }
+
+/* Cartão que realiza a rotação */
+.auth-card {
+  position: relative;
+  width: 100%;
+  min-height: 720px;
+  transform-style: preserve-3d;
+  transition: transform 0.8s ease;
+ 
+}
+
+/* Rotaçao do cartão */
+.auth-card.flipped {
+  transform: rotateY(180deg);
+}
+
+/* Estilo dos dois painéis */
+.auth-panel {
+  position: absolute;
+  inset: 0;
+  padding: 30px;
+  background: #121212;
+  border-radius: 15px;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+/* Cadastro começa virado para trás */
+.register-panel {
+  transform: rotatey(180deg);
+}
+
+/* Evita cliques no painel oculto */
+.auth-card:not(.flipped) .register-panel {
+  pointer-events: none;
+}
+
+.auth-card.flipped .login-painel {
+  pointer-events: none;
+}
+
+/* Permite clicar no painel visivel */
+.auth-card:not(.flipped) .login-painel,
+.auth-card.flipped .register-panel {
+  pointer-events: auto;
+}
+
+/* Botões para alternar */
+.auth-switch{
+  margin-top: 20px;
+  text-align: center;
+}
+
+.auth-switch button{
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #007bff;
+  color: white;
+  cursor: pointer;
+}
+.auth-switch button:hover{
+  background: #0056b3;
+}
+/* ----------- Fim Flip ----- */
 
 #login-container h2,
 #register-container h2 {
